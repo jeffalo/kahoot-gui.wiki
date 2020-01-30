@@ -1,0 +1,1 @@
+Not affiliated with `Kahoot!` Made for educational purposes.
